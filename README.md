@@ -128,15 +128,9 @@ MainForm             → Controller: olay yakalama, filtre, durum yönetimi
 
 ## Ekran Görüntüleri
 
-> `screenshots/` klasörüne en az 2 ekran görüntüsü ekleyiniz.
+![Boş Arayüz](screenshots/screenshot1_bos.png)
+![Aktif Oturum](screenshots/screenshot2_aktif.png)
 
 ---
 
-## Öğrenci Bilgileri
-
-| Alan | Değer |
-|------|-------|
-| **Ad Soyad** | Enes ALADAĞ |
-| **Öğrenci No** | 250541128 |
-| **Ders** | Nesne Tabanlı Programlama — YMH 219 |
-| **Teslim** | 30 Kasım 2026 |
+**Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128  ·  **Ders:** YMH 219 – Nesne Tabanlı Programlama
