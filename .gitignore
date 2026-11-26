@@ -1,0 +1,43 @@
+# .NET Build çıktıları
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Derleme çıktıları
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Kullanıcı tarafından oluşturulan log çıktıları
+*.log
+KeyLog_*.txt
+KeyLog_*.csv
+KeyLog_*.json
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
