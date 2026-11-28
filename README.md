@@ -1,4 +1,6 @@
 # YMH219-KeyEventLogger
+
+**Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128
 ### Klavye Olay Analizörü ve Yazım Telemetri Stüdyosu
 
 > **Nesne Tabanlı Programlama (YMH 219)** dersi kapsamında geliştirilmiştir.  
@@ -133,4 +135,4 @@ MainForm             → Controller: olay yakalama, filtre, durum yönetimi
 
 ---
 
-**Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128  ·  **Ders:** YMH 219 – Nesne Tabanlı Programlama
+**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128
